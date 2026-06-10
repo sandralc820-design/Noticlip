@@ -1,4 +1,4 @@
 #!/bin/bash
 
-open "https://sandralc820-design.github.io/noticlip/?demo=1"
-open "https://sandralc820-design.github.io/noticlip/acceso-movil.html"
+open "https://sandralc820-design.github.io/Noticlip/?demo=1"
+open "https://sandralc820-design.github.io/Noticlip/acceso-movil.html"

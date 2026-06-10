@@ -1,0 +1,7 @@
+.DS_Store
+cloudflared
+crear-qr
+vendor/
+*.log
+*.pid
+
